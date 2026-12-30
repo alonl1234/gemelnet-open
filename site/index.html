@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>גמל פתוח | לאן זז הכסף בגמל ובהשתלמות</title>
+<meta name="description" content="כלי חינמי בקוד פתוח: העברות כסף בין גופי הגמל, ובדיקת קרן מול קופות מאותו מסלול.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header>
+  <p class="brand">גמל פתוח</p>
+  <nav aria-label="ראשי"><a href="#flows">זרימות</a><a href="#check">בדיקת קרן</a><a href="#about">על הנתונים</a></nav>
+</header>
+<main>
+  <section id="flows" aria-labelledby="flows-title">
+    <h1 id="flows-title">לאן זז הכסף</h1>
+    <p class="lead" id="flows-lead" aria-live="polite">טוען נתונים…</p>
+    <div class="controls">
+      <label>מוצר <select id="product"></select></label>
+      <label>תקופה <select id="range">
+        <option value="1">חודש אחרון</option><option value="3">3 חודשים</option>
+        <option value="12" selected>12 חודשים</option><option value="0">מאז ינואר 2024</option>
+      </select></label>
+    </div>
+    <ol id="bars" class="bars"></ol>
+    <p class="note" id="flows-note"></p>
+  </section>
+  <section id="check" aria-labelledby="check-title">
+    <h2 id="check-title">בדיקת קרן</h2>
+    <p>חפשו לפי שם או מספר קופה. המספר מופיע בדוח השנתי.</p>
+    <label class="search">שם או מספר <input id="query" type="search" autocomplete="off" maxlength="60" placeholder="למשל: השתלמות מניות"></label>
+    <article id="card" class="card" tabindex="-1" hidden></article>
+    <p class="note" id="count" aria-live="polite"></p>
+    <ul id="results" class="results"></ul>
+  </section>
+  <section id="about" aria-labelledby="about-title">
+    <h2 id="about-title">על הנתונים</h2>
+    <p>מקור: רשות שוק ההון, ביטוח וחיסכון, מאגרי גמל-נט, פנסיה-נט וביטוח-נט ב-<a href="https://data.gov.il/dataset/gemelnet" rel="noopener noreferrer">data.gov.il</a>. האתר עצמאי ואינו פועל מטעם המדינה או בחסותה.</p>
+    <p>התשואות מוצגות לפני דמי ניהול. דמי הניהול הם ממוצע הקופה, ולא מה שאתם משלמים. תשואות עבר אינן מבטיחות תשואות עתידיות.</p>
+    <p>המידע כללי ומוצג כמות שהוא. אין כאן ייעוץ פנסיוני, שיווק פנסיוני או ייעוץ השקעות, ואין תחליף לייעוץ מבעל רישיון.</p>
+    <p>האתר לא אוסף פרטים, לא משתמש בעוגיות ולא שולח את החיפוש שלכם לשום מקום.</p>
+  </section>
+</main>
+<noscript>האתר צריך JavaScript כדי להציג את הנתונים.</noscript>
+</body>
+</html>
